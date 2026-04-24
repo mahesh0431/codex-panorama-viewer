@@ -1,0 +1,10 @@
+node_modules
+dist
+.runtime
+.panorama-codex-home
+.DS_Store
+exports
+.env
+.env.*
+!.env.example
+*.log
